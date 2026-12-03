@@ -338,6 +338,34 @@
       "note": "beijing_rank_20"
     },
     {
+      "id": "beijing_haidian_gongyuan",
+      "name": "海淀公园",
+      "province": "北京市",
+      "city": "",
+      "district": "",
+      "mode": 0,
+      "outside_type": 0,
+      "default_days": 7,
+      "point_aliases": [
+        "海淀公园",
+        "北京海淀公园"
+      ]
+    },
+    {
+      "id": "beijing_ditan",
+      "name": "地坛",
+      "province": "北京市",
+      "city": "",
+      "district": "",
+      "mode": 0,
+      "outside_type": 0,
+      "default_days": 7,
+      "point_aliases": [
+        "地坛",
+        "地坛公园"
+      ]
+    },
+    {
       "id": "shanghai_shiji_gongyuan",
       "name": "世纪公园",
       "province": "上海市",

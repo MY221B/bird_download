@@ -1,0 +1,129 @@
+{
+  "bird_info": {
+    "slug": "red_crowned_crane",
+    "chinese_name": "丹顶鹤",
+    "english_name": "Red-crowned Crane",
+    "scientific_name": "Grus japonensis"
+  },
+  "macaulay": [
+    {
+      "original_file": "red_crowned_crane_204687861.jpg",
+      "url": "https://res.cloudinary.com/dunr50niz/image/upload/v1797140267/bird-gallery/red_crowned_crane/macaulay/red_crowned_crane_204687861.jpg",
+      "public_id": "bird-gallery/red_crowned_crane/macaulay/red_crowned_crane_204687861",
+      "width": 1200,
+      "height": 800,
+      "format": "jpg",
+      "bytes": 60281,
+      "attribution": {
+        "photographer": null,
+        "photographer_url": "https://macaulaylibrary.org/asset/204687861",
+        "license": null,
+        "license_url": null,
+        "credit_format": null,
+        "source": "macaulay",
+        "source_id": "204687861",
+        "note": null
+      }
+    },
+    {
+      "original_file": "red_crowned_crane_65328921.jpg",
+      "url": "https://res.cloudinary.com/dunr50niz/image/upload/v1797140268/bird-gallery/red_crowned_crane/macaulay/red_crowned_crane_65328921.jpg",
+      "public_id": "bird-gallery/red_crowned_crane/macaulay/red_crowned_crane_65328921",
+      "width": 1200,
+      "height": 801,
+      "format": "jpg",
+      "bytes": 82095,
+      "attribution": {
+        "photographer": null,
+        "photographer_url": "https://macaulaylibrary.org/asset/65328921",
+        "license": null,
+        "license_url": null,
+        "credit_format": null,
+        "source": "macaulay",
+        "source_id": "65328921",
+        "note": null
+      }
+    },
+    {
+      "original_file": "red_crowned_crane_76323701.jpg",
+      "url": "https://res.cloudinary.com/dunr50niz/image/upload/v1797140269/bird-gallery/red_crowned_crane/macaulay/red_crowned_crane_76323701.jpg",
+      "public_id": "bird-gallery/red_crowned_crane/macaulay/red_crowned_crane_76323701",
+      "width": 1200,
+      "height": 800,
+      "format": "jpg",
+      "bytes": 60148,
+      "attribution": {
+        "photographer": null,
+        "photographer_url": "https://macaulaylibrary.org/asset/76323701",
+        "license": null,
+        "license_url": null,
+        "credit_format": null,
+        "source": "macaulay",
+        "source_id": "76323701",
+        "note": null
+      }
+    }
+  ],
+  "inaturalist": [
+    {
+      "original_file": "red_crowned_crane_1.jpg",
+      "url": "https://res.cloudinary.com/dunr50niz/image/upload/v1797140270/bird-gallery/red_crowned_crane/inaturalist/red_crowned_crane_1.jpg",
+      "public_id": "bird-gallery/red_crowned_crane/inaturalist/red_crowned_crane_1",
+      "width": 1024,
+      "height": 683,
+      "format": "jpg",
+      "bytes": 123461,
+      "attribution": {
+        "photographer": "austin0201",
+        "photographer_url": "https://www.inaturalist.org/observations/9600943",
+        "license": "cc-by",
+        "license_url": null,
+        "credit_format": "© austin0201 (via iNaturalist), some rights reserved (CC-BY)",
+        "source": "inaturalist",
+        "source_id": 9600943,
+        "note": null
+      }
+    },
+    {
+      "original_file": "red_crowned_crane_2.jpg",
+      "url": "https://res.cloudinary.com/dunr50niz/image/upload/v1797140271/bird-gallery/red_crowned_crane/inaturalist/red_crowned_crane_2.jpg",
+      "public_id": "bird-gallery/red_crowned_crane/inaturalist/red_crowned_crane_2",
+      "width": 1024,
+      "height": 683,
+      "format": "jpg",
+      "bytes": 83028,
+      "attribution": {
+        "photographer": "wolf2000",
+        "photographer_url": "https://www.inaturalist.org/observations/267470509",
+        "license": "cc-by-nc",
+        "license_url": null,
+        "credit_format": "© wolf2000 (via iNaturalist), some rights reserved (CC-BY-NC)",
+        "source": "inaturalist",
+        "source_id": 267470509,
+        "note": null
+      }
+    },
+    {
+      "original_file": "red_crowned_crane_3.jpg",
+      "url": "https://res.cloudinary.com/dunr50niz/image/upload/v1797140272/bird-gallery/red_crowned_crane/inaturalist/red_crowned_crane_3.jpg",
+      "public_id": "bird-gallery/red_crowned_crane/inaturalist/red_crowned_crane_3",
+      "width": 1024,
+      "height": 841,
+      "format": "jpg",
+      "bytes": 47232,
+      "attribution": {
+        "photographer": "janabehr",
+        "photographer_url": "https://www.inaturalist.org/observations/88145421",
+        "license": "cc-by-nc",
+        "license_url": null,
+        "credit_format": "© janabehr (via iNaturalist), some rights reserved (CC-BY-NC)",
+        "source": "inaturalist",
+        "source_id": 88145421,
+        "note": null
+      }
+    }
+  ],
+  "birdphotos": [],
+  "wikimedia": [],
+  "avibase": []
+}

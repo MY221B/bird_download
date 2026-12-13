@@ -366,6 +366,22 @@
       ]
     },
     {
+      "id": "qinhuangdao_beidaihe",
+      "name": "北戴河",
+      "province": "河北省",
+      "city": "秦皇岛市",
+      "district": "北戴河区",
+      "mode": 0,
+      "outside_type": 0,
+      "default_days": 7,
+      "point_aliases": [
+        "北戴河",
+        "北戴河区",
+        "鸽子窝",
+        "鸽子窝公园"
+      ]
+    },
+    {
       "id": "shanghai_shiji_gongyuan",
       "name": "世纪公园",
       "province": "上海市",

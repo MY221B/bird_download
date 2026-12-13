@@ -1,0 +1,129 @@
+{
+  "bird_info": {
+    "slug": "mongolian_gull",
+    "chinese_name": "蒙古银鸥",
+    "english_name": "Mongolian Gull",
+    "scientific_name": "Larus mongolicus"
+  },
+  "macaulay": [
+    {
+      "original_file": "mongolian_gull_595178371.jpg",
+      "url": "https://res.cloudinary.com/dunr50niz/image/upload/v1797140273/bird-gallery/mongolian_gull/macaulay/mongolian_gull_595178371.jpg",
+      "public_id": "bird-gallery/mongolian_gull/macaulay/mongolian_gull_595178371",
+      "width": 1032,
+      "height": 690,
+      "format": "jpg",
+      "bytes": 36163,
+      "attribution": {
+        "photographer": null,
+        "photographer_url": "https://macaulaylibrary.org/asset/595178371",
+        "license": null,
+        "license_url": null,
+        "credit_format": null,
+        "source": "macaulay",
+        "source_id": "595178371",
+        "note": null
+      }
+    },
+    {
+      "original_file": "mongolian_gull_630517999.jpg",
+      "url": "https://res.cloudinary.com/dunr50niz/image/upload/v1797140274/bird-gallery/mongolian_gull/macaulay/mongolian_gull_630517999.jpg",
+      "public_id": "bird-gallery/mongolian_gull/macaulay/mongolian_gull_630517999",
+      "width": 1200,
+      "height": 800,
+      "format": "jpg",
+      "bytes": 101193,
+      "attribution": {
+        "photographer": null,
+        "photographer_url": "https://macaulaylibrary.org/asset/630517999",
+        "license": null,
+        "license_url": null,
+        "credit_format": null,
+        "source": "macaulay",
+        "source_id": "630517999",
+        "note": null
+      }
+    },
+    {
+      "original_file": "mongolian_gull_659020455.jpg",
+      "url": "https://res.cloudinary.com/dunr50niz/image/upload/v1797140276/bird-gallery/mongolian_gull/macaulay/mongolian_gull_659020455.jpg",
+      "public_id": "bird-gallery/mongolian_gull/macaulay/mongolian_gull_659020455",
+      "width": 1200,
+      "height": 800,
+      "format": "jpg",
+      "bytes": 79846,
+      "attribution": {
+        "photographer": null,
+        "photographer_url": "https://macaulaylibrary.org/asset/659020455",
+        "license": null,
+        "license_url": null,
+        "credit_format": null,
+        "source": "macaulay",
+        "source_id": "659020455",
+        "note": null
+      }
+    }
+  ],
+  "inaturalist": [
+    {
+      "original_file": "mongolian_gull_1.jpg",
+      "url": "https://res.cloudinary.com/dunr50niz/image/upload/v1797140277/bird-gallery/mongolian_gull/inaturalist/mongolian_gull_1.jpg",
+      "public_id": "bird-gallery/mongolian_gull/inaturalist/mongolian_gull_1",
+      "width": 1024,
+      "height": 767,
+      "format": "jpg",
+      "bytes": 21812,
+      "attribution": {
+        "photographer": "smalltown_huang",
+        "photographer_url": "https://www.inaturalist.org/observations/147730344",
+        "license": "cc-by-nc",
+        "license_url": null,
+        "credit_format": "© smalltown_huang (via iNaturalist), some rights reserved (CC-BY-NC)",
+        "source": "inaturalist",
+        "source_id": 147730344,
+        "note": null
+      }
+    },
+    {
+      "original_file": "mongolian_gull_2.jpg",
+      "url": "https://res.cloudinary.com/dunr50niz/image/upload/v1797140277/bird-gallery/mongolian_gull/inaturalist/mongolian_gull_2.jpg",
+      "public_id": "bird-gallery/mongolian_gull/inaturalist/mongolian_gull_2",
+      "width": 1024,
+      "height": 683,
+      "format": "jpg",
+      "bytes": 64553,
+      "attribution": {
+        "photographer": "plains-wanderer",
+        "photographer_url": "https://www.inaturalist.org/observations/253893849",
+        "license": "cc-by-nc",
+        "license_url": null,
+        "credit_format": "© plains-wanderer (via iNaturalist), some rights reserved (CC-BY-NC)",
+        "source": "inaturalist",
+        "source_id": 253893849,
+        "note": null
+      }
+    },
+    {
+      "original_file": "mongolian_gull_3.jpg",
+      "url": "https://res.cloudinary.com/dunr50niz/image/upload/v1797140278/bird-gallery/mongolian_gull/inaturalist/mongolian_gull_3.jpg",
+      "public_id": "bird-gallery/mongolian_gull/inaturalist/mongolian_gull_3",
+      "width": 1024,
+      "height": 768,
+      "format": "jpg",
+      "bytes": 69384,
+      "attribution": {
+        "photographer": "podo92",
+        "photographer_url": "https://www.inaturalist.org/observations/232898205",
+        "license": "cc-by-nc",
+        "license_url": null,
+        "credit_format": "© podo92 (via iNaturalist), some rights reserved (CC-BY-NC)",
+        "source": "inaturalist",
+        "source_id": 232898205,
+        "note": null
+      }
+    }
+  ],
+  "birdphotos": [],
+  "wikimedia": [],
+  "avibase": []
+}

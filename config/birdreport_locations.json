@@ -366,6 +366,21 @@
       ]
     },
     {
+      "id": "beijing_taoranting_gongyuan",
+      "name": "陶然亭公园",
+      "province": "北京市",
+      "city": "",
+      "district": "",
+      "mode": 0,
+      "outside_type": 0,
+      "default_days": 7,
+      "point_aliases": [
+        "陶然亭",
+        "陶然亭公园",
+        "北京陶然亭公园"
+      ]
+    },
+    {
       "id": "qinhuangdao_beidaihe",
       "name": "北戴河",
       "province": "河北省",
